@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compiler Tokenizer Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Compiler Tokenizer Lab</h1>
+      <p>Mini language parser + evaluator with AST inspection and diagnostics.</p>
+    </header>
+
+    <section class="toolbar">
+      <button id="run">Compile + Execute</button>
+      <button id="sample">Load Sample Program</button>
+      <span id="status">Idle</span>
+    </section>
+
+    <section class="grid">
+      <article>
+        <h2>Source</h2>
+        <textarea id="source" spellcheck="false"></textarea>
+      </article>
+
+      <article>
+        <h2>Tokens</h2>
+        <pre id="tokens"></pre>
+      </article>
+
+      <article>
+        <h2>AST</h2>
+        <pre id="ast"></pre>
+      </article>
+
+      <article>
+        <h2>Output</h2>
+        <pre id="output"></pre>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

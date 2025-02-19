@@ -1,0 +1,94 @@
+:root {
+  --bg: #f8f3ee;
+  --panel: #ffffff;
+  --line: #e2d5c7;
+  --ink: #2f251b;
+  --muted: #7f6953;
+  --accent: #b75d2b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 10% 10%, #fff0df 0, transparent 35%),
+    radial-gradient(circle at 84% 15%, #f9ebff 0, transparent 30%),
+    var(--bg);
+  color: var(--ink);
+  font-family: "IBM Plex Sans", "Segoe UI", Tahoma, sans-serif;
+}
+
+.app {
+  width: min(96vw, 1280px);
+  margin: 1rem auto;
+  border: 1px solid #e6d9cd;
+  border-radius: 16px;
+  background: var(--panel);
+  padding: 1rem;
+  box-shadow: 0 12px 26px rgba(93, 59, 25, 0.1);
+}
+
+h1, h2 { margin: 0; }
+
+p {
+  margin: 0.35rem 0 0.8rem;
+  color: var(--muted);
+}
+
+.toolbar {
+  display: flex;
+  gap: 0.55rem;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+button {
+  border: 1px solid #c6a88e;
+  border-radius: 10px;
+  background: #fff2e7;
+  color: #553217;
+  padding: 0.45rem 0.65rem;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover { border-color: #ab7d58; }
+
+#status {
+  margin-left: auto;
+  color: #704f35;
+  font-size: 0.9rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+article {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fffdf9;
+  padding: 0.55rem;
+}
+
+textarea,
+pre {
+  width: 100%;
+  min-height: 280px;
+  margin-top: 0.45rem;
+  border: 1px solid #ddceb9;
+  border-radius: 10px;
+  padding: 0.6rem;
+  font: 13px/1.45 "JetBrains Mono", "Consolas", monospace;
+  background: #fffcf7;
+  overflow: auto;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 1000px) {
+  .grid { grid-template-columns: 1fr; }
+}
